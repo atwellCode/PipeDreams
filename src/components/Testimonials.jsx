@@ -93,9 +93,9 @@ const Testimonials = () => {
 
         <div className="text-center mt-12">
           <p className="text-gray-500 text-sm mb-4">Ready to experience the PipeDreams difference?</p>
-          <a href="/contact" className="inline-block bg-[#0f2e1a] hover:bg-green-600 text-white font-bold px-8 py-4 rounded-lg text-sm transition-all duration-200 no-underline">
+          <div href="/contact" className="inline-block bg-[#0f2e1a] hover:bg-green-600 text-white font-bold px-8 py-4 rounded-lg text-sm transition-all duration-200 no-underline">
             Get Your Free Quote Today
-          </a>
+          </div>
         </div>
 
       </div>
