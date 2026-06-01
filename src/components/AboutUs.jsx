@@ -143,37 +143,7 @@ const AboutUs = () => {
       </div>
 
       {/* Timeline */}
-      <div className="bg-[#0f2e1a] py-16 px-6">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <p className="text-green-400 text-xs font-bold tracking-widest uppercase mb-2">Our Journey</p>
-            <h3 className="text-white text-2xl md:text-3xl font-extrabold">How We Got Here</h3>
-          </div>
-          <div className="relative">
-            <div className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-px bg-green-800 -translate-x-px" />
-            <div className="flex flex-col gap-8">
-              {milestones.map((m, i) => (
-                <div key={m.year} className={`flex flex-col lg:flex-row items-start lg:items-center gap-4 lg:gap-0 ${i % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'}`}>
-                  <div className={`lg:w-5/12 ${i % 2 === 0 ? 'lg:pr-12 lg:text-right' : 'lg:pl-12 lg:text-left lg:ml-auto'}`}>
-                    <div className="bg-[#1a3d22] border border-[#1a6b3a] hover:border-green-400 rounded-2xl p-5 transition-colors duration-200">
-                      <p className="text-green-400 text-xs font-bold uppercase tracking-widest mb-1">{m.year}</p>
-                      <h4 className="text-white font-bold text-base mb-2">{m.title}</h4>
-                      <p className="text-green-100/60 text-sm leading-relaxed">{m.desc}</p>
-                    </div>
-                  </div>
-                  <div className="hidden lg:flex lg:w-2/12 justify-center items-start pt-4">
-                    <div className="w-12 h-12 rounded-full bg-green-400 text-[#0f2e1a] text-lg flex items-center justify-center border-4 border-[#0f2e1a] z-10 shrink-0">
-                      {m.icon}
-                    </div>
-                  </div>
-                  <div className="hidden lg:block lg:w-5/12" />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-
+      
       {/* Team */}
       <div className="bg-white py-16 px-6 border-t border-green-50">
         <div className="max-w-6xl mx-auto">
